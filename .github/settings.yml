@@ -1,0 +1,27 @@
+# Repository settings — managed by https://github.com/apps/settings
+
+repository:
+  name: tailscale-gke
+  description: Terraform configuration for deploying a Tailscale exit node on GKE to route traffic through a Google Cloud public IP
+  homepage: https://github.com/idvoretskyi/tailscale-gke
+  topics:
+    - gke
+    - google-cloud
+    - kubernetes
+    - terraform
+    - tailscale
+    - vpn
+    - networking
+    - infrastructure-as-code
+  private: false
+  has_issues: true
+  has_projects: false
+  has_wiki: false
+  has_downloads: true
+  default_branch: main
+  allow_squash_merge: true
+  allow_merge_commit: false
+  allow_rebase_merge: false
+  delete_branch_on_merge: true
+  enable_automated_security_fixes: true
+  enable_vulnerability_alerts: true
